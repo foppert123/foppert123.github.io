@@ -622,3 +622,6 @@ iframe { max-width: 100%; }
 .lesson-sheet .tiles { padding-left: 0; columns: 2 300px; }
 .lesson-sheet .tile p { margin: 0.4rem 0 0; }
 .lesson .lead { margin-bottom: 1.25rem; }
+
+.two-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; align-items: start; }
+.two-plans section { border: 1px solid #C9D6E3; border-radius: var(--radius); padding: 1.25rem; }
