@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,16 +10,19 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <script src="js/menu.js" defer></script>
 </head>
 <body>
     <header>
-       <div class="container">
-                <div class="logo">
-                    <img src="material/logo-removebg-preview.png" alt="Логотип" />
-                    <h2>Сайт вчителя</h2>
-                </div>
+        <div class="container">
+            <div class="logo">
+                <img src="material/logo-removebg-preview.png" alt="Логотип">
+                <h2>Сайт вчителя</h2>
+            </div>
+            <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">☰ Меню</button>
             <nav>
-                <ul class="nav-list">
+                <ul class="nav-list" id="menu">
                     <li><a href="index.html">Головна</a></li>
                     <li><a href="about.html">Про вчителя</a></li>
                     <li class="dropdown">
@@ -32,108 +35,104 @@
                     </li>
                     <li><a href="student.html">Для учнів</a></li>
                     <li><a href="parents.html">Для батьків</a></li>
-                    <li><a href="teachers.html">Для вчителів</a></li>
+                    <li><a href="teachers.html" aria-current="page">Для вчителів</a></li>
+                    <li class="dropdown">
+                        <a href="#">Практика &#9662;</a>
+                        <div class="dropdown-content">
+                            <div class="submenu">
+                                <a href="practica-zsso.html">Практика в ЗССО &#9656;</a>
+                                <div class="submenu-content">
+                                    <a href="plan.html">План-конспект</a>
+                                    <a href="practica.html">Відгук</a>
+                                </div>
+                            </div>
+                            <a href="practica-zpo.html">Практика в ЗПО</a>
+                            <div class="submenu">
+                                <a href="informatyka-zpto.html">Інформатика у ЗП(ПТ)О &#9656;</a>
+                                <div class="submenu-content">
+                                    <a href="metod-skarbnychka.html">Методична скарбничка</a>
+                                    <a href="analitychna-dovidka.html">Аналітична довідка</a>
+                                    <a href="ktp.html">КТП</a>
+                                    <a href="metod-kartka.html">Методична картка</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
                     <li><a href="contact.html">Контактна інформація</a></li>
                 </ul>
             </nav>
         </div>
     </header>
-    <div class="container">
-    <h1 style="text-align: center;">Дорогі колеги!</h1>
-    <p style="text-align:center; font-weight:600;">
-        Цей розділ з переліком освітніх ресурсів!
-    </p>
-    <div class="links-wrapper">
-    <h2 style="text-align: center;">Освітні веб-сайти</h2>
-    <ul>
-        <li><a href="http://www.mon.gov.ua/" target="_blank">http://www.mon.gov.ua/</a> – офіційний сайт Міністерства освіти та науки України.</li>
-        <li><a href="http://www.iteach.com.ua" target="_blank">http://www.iteach.com.ua</a> – український сайт програми Intel «Навчання для майбутнього».</li>
-        <li><a href="http://www.intel.com/education/teach" target="_blank">http://www.intel.com/education/teach</a> – Intel® Teach to the Future</li>
-    </ul>
-
-    <h2 style="text-align: center;">Українські освітні портали</h2>
-    <ul>
-        <li><a href="http://osvita.org.ua" target="_blank">http://osvita.org.ua</a> – освітній портал – каталог освітніх ресурсів, новини освіти, вищі навчальні заклади України і за кордоном</li>
-        <li><a href="http://www.ccf.kiev.ua/" target="_blank">http://www.ccf.kiev.ua/</a> – соціальна освіта в Україні (організація семінарів, тренінгів, дистанційна освіта у галузі соціальної педагогіки)</li>
-        <li><a href="http://www.library.kherson.ua/teach/stady_teach.html" target="_blank">http://www.library.kherson.ua/teach/stady_teach.html</a> – для вчителів – методичні розробки, навчальні програми, для учнів – бібліотеки, реферати, олімпіади, адреси шкіл Києва та України</li>
-        <li><a href="http://www.edu.kiev.ua/" target="_blank">http://www.edu.kiev.ua/</a> – сервер Головного управління освіти Київської держадміністрації. Концепція інформатизації шкіл м. Києва, телеконференція, адреси і телефони шкіл</li>
-        <li><a href="http://www.osvita.org" target="_blank">http://www.osvita.org</a> – Освітньо-консультативний центр "Освіта"</li>
-        <li><a href="http://o-svit.iatp.org.ua" target="_blank">http://o-svit.iatp.org.ua</a> – каталог освітніх ресурсів О-СВІТ – інформація для учнів, студентів, педагогів, науковців.</li>
-        <li><a href="http://www.osvita.org.ua/" target="_blank">http://www.osvita.org.ua/</a> – освітній портал. Події освіти, статті, каталог вищих навчальних закладів України.</li>
-        <li><a href="http://ru.osvita.ua/vnz/guide/" target="_blank">http://ru.osvita.ua/vnz/guide/</a> – каталог навчальних закладів України.</li>
-        <li><a href="http://www.intellect.org.ua" target="_blank">http://www.intellect.org.ua</a> – охорона прав інтелектуальної власності в Україні</li>
-    </ul>
-
-    <h2 style="text-align: center;">Офіційні веб-сторінки</h2>
-    <ul>
-        <li><a href="http://www.mon.gov.ua" target="_blank">http://www.mon.gov.ua</a> – офіційний сайт Міністерства освіти та науки України.</li>
-        <li><a href="http://naps.gov.ua/" target="_blank">http://naps.gov.ua/</a> – Академія педагогічних наук України</li>
-        <li><a href="http://dniokh.gov.ua/" target="_blank">http://dniokh.gov.ua/</a> – Управління освіти і науки Харківської обласної державної адміністрації.</li>
-        <li><a href="http://www.kharkivosvita.net.ua/" target="_blank">http://www.kharkivosvita.net.ua/</a> – Офіційний сайт Управління освіти Харківської міської ради</li>
-    </ul>
-
-    <h2 style="text-align: center;">Післядипломна освіта</h2>
-    <ul>
-        <li><a href="http://edu-post-diploma.kharkov.ua/" target="_blank">http://edu-post-diploma.kharkov.ua/</a> – Харківський обласний інститут післядипломної освіти педагогічних кадрів</li>
-        <li><a href="http://umo.edu.ua/institutes/cippo" target="_blank">http://umo.edu.ua/institutes/cippo</a> – Центр інституту післядипломної освіти АПН України</li>
-        <li><a href="http://www.znu.edu.ua/" target="_blank">http://www.znu.edu.ua/</a> – факультет післядипломної освіти Запорізького державного університету пропонує отримати другу вищу освіту</li>
-        <li><a href="http://www.irtc.org.ua/" target="_blank">http://www.irtc.org.ua/</a> – сайт Міжнародного науково-навчального центру інформаційних технологій і систем</li>
-        <li><a href="http://www.ukrlibworld.kiev.ua/" target="_blank">http://www.ukrlibworld.kiev.ua/</a> – Державна науково-педагогічна бібліотека</li>
-        <li><a href="http://dnpb.gov.ua/ua/" target="_blank">http://dnpb.gov.ua/ua/</a> – Державна науково-педагогічна бібліотека ім. Сухомлинського</li>
-    </ul>
-
-    <h2 style="text-align: center;">Періодичні видання для педагогів</h2>
-    <ul>
-        <li><a href="http://dir.meta.ua/science-education/education-news/" target="_blank">http://dir.meta.ua/science-education/education-news/</a> – каталог педагогічних газет і журналів, видавництв, адреси сайтів</li>
-        <li><a href="http://www.1september.ru/" target="_blank">http://www.1september.ru/</a> – електронна версія газети видавничого дому "Первое сентября": "Начальная школа"</li>
-        <li><a href="http://www.ug.ru/" target="_blank">http://www.ug.ru/</a> – інформаційний сайт "Учительской газеты"</li>
-        <li><a href="http://www.nbuv.gov.ua/" target="_blank">http://www.nbuv.gov.ua/</a> – Національна бібліотека України імені В.І. Вернадського представляє електронний каталог періодичних видань</li>
-    </ul>
-
-    <h2 style="text-align: center;">Електронні педагогічні форуми</h2>
-    <p>
+    <main class="page-main">
+        <div class="container page">
+<h1>Дорогі колеги!</h1>
+<p class="lead">У цьому розділі зібрано перелік освітніх ресурсів.</p>
+<h2>Навчальна програма з інформатики (Морзе, Барна)</h2>
+<ul class="tiles">
+<li class="tile"><a href="https://drive.google.com/file/d/11eaTWGqRcI5SxsO35VFrTV3ipNaUu5X6/view" target="_blank" rel="noopener">Модельне планування 5-6 клас Інформатика(Морзе Н.В, Барна О.В.)</a><p>Офіційне планування.</p><span class="host">drive.google.com</span></li>
+<li class="tile"><a href="https://drive.google.com/file/d/1PSmRpXQl_06QH_Okj_WDk7ywxxxB_o7_/view" target="_blank" rel="noopener">Модельне планування 7-9 клас Інформатика(Морзе Н.В, Барна О.В.)</a><p>Офіційне планування.</p><span class="host">drive.google.com</span></li>
+<li class="tile"><a href="https://docs.google.com/document/d/1t5lwVLLxDieEFg4AJdOk1WX0qcFPRNDc/edit" target="_blank" rel="noopener">Календарно-тематичне планування уроків Інформатика 5 клас</a><p>1,5 години на тиждень, 52 години на рік</p><span class="host">docs.google.com</span></li>
+<li class="tile"><a href="https://naurok.com.ua/kalendarne-planuvannya-z-informatiki-6-klas-nush-navchalniy-rik-1-5-godini-na-tizhden-za-n-morze-o-barna-358787.html" target="_blank" rel="noopener">Календарно-тематичне планування уроків інформатики для 6 класу</a><p>1,5 години на тиждень, 52 години на рік.</p><span class="host">naurok.com.ua</span></li>
+<li class="tile"><a href="https://docs.google.com/document/d/1kDqKJviQnuMIH3LbkKqiKJ8ulPX-R_bO/edit" target="_blank" rel="noopener">Календарно-тематичне планування уроків інформатики для 7 класу</a><p>1,5 години на тиждень, 52 години на рік.</p><span class="host">docs.google.com</span></li>
+<li class="tile"><a href="https://drive.google.com/drive/folders/15TyIo1HeNZQS0wrnUKxkvY4Y-UH2YYkz" target="_blank" rel="noopener">Календарно-тематичне планування уроків інформатики для 8 класу</a><p>1,5 години на тиждень, 52 години на рік.</p><span class="host">drive.google.com</span></li>
+<li class="tile"><a href="https://naurok.com.ua/kalendarne-planuvannya-z-informatiki-dlya-9-klasu-61134.html" target="_blank" rel="noopener">Календарно-тематичне планування уроків інформатики для 9 класу</a><p>2 години на тиждень, 70 годин на рік.</p><span class="host">naurok.com.ua</span></li>
+</ul>
+<h2>Освітні веб-сайти</h2>
+<ul class="tiles">
+<li class="tile"><a href="http://www.mon.gov.ua/" target="_blank" rel="noopener">Міністерство освіти і науки України</a><p>Офіційний сайт Міністерства освіти та науки України.</p><span class="host">mon.gov.ua</span></li>
+<li class="tile"><a href="http://www.iteach.com.ua" target="_blank" rel="noopener">Intel «Навчання для майбутнього»</a><p>Український сайт програми Intel «Навчання для майбутнього».</p><span class="host">iteach.com.ua</span></li>
+<li class="tile"><a href="http://www.intel.com/education/teach" target="_blank" rel="noopener">Intel® Teach to the Future</a><span class="host">intel.com</span></li>
+</ul>
+<h2>Українські освітні портали</h2>
+<ul class="tiles">
+<li class="tile"><a href="http://osvita.org.ua" target="_blank" rel="noopener">Освітній портал osvita.org.ua</a><p>Освітній портал – каталог освітніх ресурсів, новини освіти, вищі навчальні заклади України і за кордоном</p><span class="host">osvita.org.ua</span></li>
+<li class="tile"><a href="http://www.ccf.kiev.ua/" target="_blank" rel="noopener">Соціальна освіта в Україні</a><p>Соціальна освіта в Україні (організація семінарів, тренінгів, дистанційна освіта у галузі соціальної педагогіки)</p><span class="host">ccf.kiev.ua</span></li>
+<li class="tile"><a href="http://www.library.kherson.ua/teach/stady_teach.html" target="_blank" rel="noopener">Для вчителів і учнів (бібліотека, Херсон)</a><p>Для вчителів – методичні розробки, навчальні програми, для учнів – бібліотеки, реферати, олімпіади, адреси шкіл Києва та України</p><span class="host">library.kherson.ua</span></li>
+<li class="tile"><a href="http://www.edu.kiev.ua/" target="_blank" rel="noopener">Освіта Києва</a><p>Сервер Головного управління освіти Київської держадміністрації. Концепція інформатизації шкіл м. Києва, телеконференція, адреси і телефони шкіл</p><span class="host">edu.kiev.ua</span></li>
+<li class="tile"><a href="http://www.osvita.org" target="_blank" rel="noopener">Центр «Освіта»</a><p>Освітньо-консультативний центр "Освіта"</p><span class="host">osvita.org</span></li>
+<li class="tile"><a href="http://o-svit.iatp.org.ua" target="_blank" rel="noopener">Каталог освітніх ресурсів О-СВІТ</a><p>Каталог освітніх ресурсів О-СВІТ – інформація для учнів, студентів, педагогів, науковців.</p><span class="host">o-svit.iatp.org.ua</span></li>
+<li class="tile"><a href="http://www.osvita.org.ua/" target="_blank" rel="noopener">Освітній портал: події та статті</a><p>Освітній портал. Події освіти, статті, каталог вищих навчальних закладів України.</p><span class="host">osvita.org.ua</span></li>
+<li class="tile"><a href="http://ru.osvita.ua/vnz/guide/" target="_blank" rel="noopener">Каталог навчальних закладів</a><p>Каталог навчальних закладів України.</p><span class="host">ru.osvita.ua</span></li>
+<li class="tile"><a href="http://www.intellect.org.ua" target="_blank" rel="noopener">Інтелектуальна власність в Україні</a><p>Охорона прав інтелектуальної власності в Україні</p><span class="host">intellect.org.ua</span></li>
+</ul>
+<h2>Офіційні веб-сторінки</h2>
+<ul class="tiles">
+<li class="tile"><a href="http://www.mon.gov.ua" target="_blank" rel="noopener">Міністерство освіти і науки України</a><p>Офіційний сайт Міністерства освіти та науки України.</p><span class="host">mon.gov.ua</span></li>
+<li class="tile"><a href="http://naps.gov.ua/" target="_blank" rel="noopener">Академія педагогічних наук України</a><p>Академія педагогічних наук України</p><span class="host">naps.gov.ua</span></li>
+<li class="tile"><a href="http://dniokh.gov.ua/" target="_blank" rel="noopener">Освіта Харківської області</a><p>Управління освіти і науки Харківської обласної державної адміністрації.</p><span class="host">dniokh.gov.ua</span></li>
+<li class="tile"><a href="http://www.kharkivosvita.net.ua/" target="_blank" rel="noopener">Управління освіти Харкова</a><p>Офіційний сайт Управління освіти Харківської міської ради</p><span class="host">kharkivosvita.net.ua</span></li>
+</ul>
+<h2>Післядипломна освіта</h2>
+<ul class="tiles">
+<li class="tile"><a href="http://edu-post-diploma.kharkov.ua/" target="_blank" rel="noopener">Харківський обласний інститут післядипломної освіти</a><p>Харківський обласний інститут післядипломної освіти педагогічних кадрів</p><span class="host">edu-post-diploma.kharkov.ua</span></li>
+<li class="tile"><a href="http://umo.edu.ua/institutes/cippo" target="_blank" rel="noopener">Центр інституту післядипломної освіти</a><p>Центр інституту післядипломної освіти АПН України</p><span class="host">umo.edu.ua</span></li>
+<li class="tile"><a href="http://www.znu.edu.ua/" target="_blank" rel="noopener">Запорізький державний університет</a><p>Факультет післядипломної освіти Запорізького державного університету пропонує отримати другу вищу освіту</p><span class="host">znu.edu.ua</span></li>
+<li class="tile"><a href="http://www.irtc.org.ua/" target="_blank" rel="noopener">Центр інформаційних технологій і систем</a><p>Сайт Міжнародного науково-навчального центру інформаційних технологій і систем</p><span class="host">irtc.org.ua</span></li>
+<li class="tile"><a href="http://www.ukrlibworld.kiev.ua/" target="_blank" rel="noopener">Державна науково-педагогічна бібліотека</a><p>Державна науково-педагогічна бібліотека</p><span class="host">ukrlibworld.kiev.ua</span></li>
+<li class="tile"><a href="http://dnpb.gov.ua/ua/" target="_blank" rel="noopener">Бібліотека ім. Сухомлинського</a><p>Державна науково-педагогічна бібліотека ім. Сухомлинського</p><span class="host">dnpb.gov.ua</span></li>
+</ul>
+<h2>Періодичні видання для педагогів</h2>
+<ul class="tiles">
+<li class="tile"><a href="http://dir.meta.ua/science-education/education-news/" target="_blank" rel="noopener">Каталог педагогічних видань</a><p>Каталог педагогічних газет і журналів, видавництв, адреси сайтів</p><span class="host">dir.meta.ua</span></li>
+<li class="tile"><a href="http://www.1september.ru/" target="_blank" rel="noopener">«Первое сентября»</a><p>Електронна версія газети видавничого дому "Первое сентября": "Начальная школа"</p><span class="host">1september.ru</span></li>
+<li class="tile"><a href="http://www.ug.ru/" target="_blank" rel="noopener">«Учительская газета»</a><p>Інформаційний сайт "Учительской газеты"</p><span class="host">ug.ru</span></li>
+<li class="tile"><a href="http://www.nbuv.gov.ua/" target="_blank" rel="noopener">Бібліотека ім. В. І. Вернадського</a><p>Національна бібліотека України імені В.І. Вернадського представляє електронний каталог періодичних видань</p><span class="host">nbuv.gov.ua</span></li>
+</ul>
+<h2>Електронні педагогічні форуми</h2>
+<p>
         <strong>Форум</strong> (англ. www-conference, синоніми: конференція, веб-конференція) — інструмент для спілкування на сайті. 
         В окремих випадках організовуються форуми-прес-конференції в Інтернеті, для спілкування користувачів сайту із запрошеними гостями.
     </p>
-    <ul>
-        <li><a href="http://cen.iatp.org.ua/" target="_blank">http://cen.iatp.org.ua/</a> – форум на сторінках сайту мережі громадянської освіти в Україні</li>
-        <li><a href="http://www.gurt.org.ua/vacancies/" target="_blank">http://www.gurt.org.ua/vacancies/</a> – інформація від Центру розвитку громадських організацій "Гурт"</li>
-        <li><a href="http://nauka.in.ua/forum/index.php?PAGE_NAME=forums&GID=3" target="_blank">http://nauka.in.ua/forum/index.php?PAGE_NAME=forums&GID=3</a> – форум "Реформування освіти в Україні"</li>
-        <li><a href="http://www.library.kherson.ua/teach/stady_07.htm" target="_blank">http://www.library.kherson.ua/teach/stady_07.htm</a> – "Інтернет для вчителя" – сторінки сайту бібліотеки і тренінг-програма засвоєння навичок пошуку інформації для вас!</li>
-    </ul>
-</div>
-</div>
-
-    <div class="container">
-        <h2 class="links-title-list">Навчальна програма з Інформатики (Морзе,Барна)</h2>
-      <div class="links-wrapper">
-  <ul class="links-list">
-    <li>
-      <a href="https://drive.google.com/file/d/11eaTWGqRcI5SxsO35VFrTV3ipNaUu5X6/view" target="_blank">Модельне планування 5-6 клас Інформатика(Морзе Н.В, Барна О.В.)</a> — офіційне планування.
-    </li>
-    <li>
-      <a href="https://drive.google.com/file/d/1PSmRpXQl_06QH_Okj_WDk7ywxxxB_o7_/view" target="_blank">Модельне планування 7-9 клас Інформатика(Морзе Н.В, Барна О.В.)</a> — офіційне планування.
-    </li>
-    <li>
-      <a href="https://docs.google.com/document/d/1t5lwVLLxDieEFg4AJdOk1WX0qcFPRNDc/edit" target="_blank">Календарно-тематичне планування уроків Інформатика 5 клас  </a> — <br>1,5 години на тиждень, 52 години на рік
-    </li>
-    <li>
-      <a href="https://naurok.com.ua/kalendarne-planuvannya-z-informatiki-6-klas-nush-navchalniy-rik-1-5-godini-na-tizhden-za-n-morze-o-barna-358787.html" target="_blank">Календарно-тематичне планування уроків інформатики для 6 класу</a> — 1,5 години на тиждень, 52 години на рік.
-    </li>
-     <li>
-      <a href="https://docs.google.com/document/d/1kDqKJviQnuMIH3LbkKqiKJ8ulPX-R_bO/edit" target="_blank">Календарно-тематичне планування уроків інформатики для 7 класу</a> — 1,5 години на тиждень, 52 години на рік.
-    </li>
-    <li>
-      <a href="https://drive.google.com/drive/folders/15TyIo1HeNZQS0wrnUKxkvY4Y-UH2YYkz" target="_blank">Календарно-тематичне планування уроків інформатики для 8 класу</a> — 1,5 години на тиждень, 52 години на рік.
-    </li>
-    <li>
-      <a href="https://naurok.com.ua/kalendarne-planuvannya-z-informatiki-dlya-9-klasu-61134.html" target="_blank">Календарно-тематичне планування уроків інформатики для 9 класу</a> — 2 години на тиждень, 70 години на рік.
-    </li>
-  </ul>
-</div>
-  </div>
-  <footer>
-        &copy; 2025 Mykhailo Vechirko | All rights reserved. | Contact: mykhailovechirko@gmail.com
+<ul class="tiles">
+<li class="tile"><a href="http://cen.iatp.org.ua/" target="_blank" rel="noopener">Форум громадянської освіти</a><p>Форум на сторінках сайту мережі громадянської освіти в Україні</p><span class="host">cen.iatp.org.ua</span></li>
+<li class="tile"><a href="http://www.gurt.org.ua/vacancies/" target="_blank" rel="noopener">Центр «Гурт»</a><p>Інформація від Центру розвитку громадських організацій "Гурт"</p><span class="host">gurt.org.ua</span></li>
+<li class="tile"><a href="http://nauka.in.ua/forum/index.php?PAGE_NAME=forums&GID=3" target="_blank" rel="noopener">Форум «Реформування освіти в Україні»</a><p>Форум "Реформування освіти в Україні"</p><span class="host">nauka.in.ua</span></li>
+<li class="tile"><a href="http://www.library.kherson.ua/teach/stady_07.htm" target="_blank" rel="noopener">«Інтернет для вчителя»</a><p>"Інтернет для вчителя" – сторінки сайту бібліотеки і тренінг-програма засвоєння навичок пошуку інформації для вас!</p><span class="host">library.kherson.ua</span></li>
+</ul>
+        </div>
+    </main>
+    <footer>
+        &copy; 2025–2026 Mykhailo Vechirko | Всі права захищені. | Контакти: <a href="mailto:mykhailovechirko@gmail.com" style="color:inherit">mykhailovechirko@gmail.com</a>
     </footer>
 </body>
 </html>
