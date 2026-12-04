@@ -1,7 +1,7 @@
 :root {
-    --primary: #4F8A8B;
-    --secondary: #E6F0FA;
-    --accent: #FBD46D;
+    --primary: #1F4E79;
+    --secondary: #F3F6FA;
+    --accent: #FFC857;
     --text: #222;
     --shadow: 0 2px 8px rgba(0,0,0,0.07);
     --radius: 12px;
@@ -38,8 +38,8 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: nowrap;
-    gap: 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
     font-weight: 600;
     white-space: nowrap;
 }
@@ -65,7 +65,7 @@ nav {
     display: none;
     position: absolute;
     left: 0;
-    top: 2.8rem;
+    top: 100%;
     background: #fff;
     min-width: 220px;
     box-shadow: var(--shadow);
@@ -303,8 +303,8 @@ footer {
     max-width: 1200px;
     margin: 2rem auto;
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 250px));
-    gap: 10rem;
+    grid-template-columns: repeat(auto-fit, 250px);
+    gap: 2rem;
     justify-content: center;
 }
 
@@ -371,4 +371,34 @@ footer {
 .logo img {
   height: 40px; 
   width: auto;
+}
+
+.dropdown ~ .dropdown .dropdown-content { left: auto; right: 0; }
+
+/* Меню в один ряд на широких екранах */
+@media (min-width: 1000px) {
+    header .container { width: 96%; max-width: 1300px; }
+    .nav-list { flex-wrap: nowrap; width: 100%; justify-content: space-between; gap: 0.25rem; font-size: clamp(0.75rem, 1.15vw, 0.95rem); }
+    .nav-list > li > a { padding: 0.5rem 0.4rem; }
+}
+
+/* Вкладене меню */
+.submenu { position: relative; display: flex; flex-direction: column; }
+.submenu-content {
+    display: none; flex-direction: column; position: absolute; right: 100%; top: -0.5rem;
+    background: #fff; min-width: 230px; padding: 0.5rem 0; box-shadow: var(--shadow); border-radius: var(--radius);
+}
+.submenu:hover > .submenu-content, .submenu:focus-within > .submenu-content { display: flex; }
+@media (max-width: 999px) {
+    .submenu-content { display: flex; position: static; box-shadow: none; padding: 0 0 0 1rem; min-width: 0; }
+}
+
+/* Вкладене меню відкривається праворуч */
+@media (min-width: 1000px) {
+    .submenu-content { left: 100%; right: auto; }
+}
+@media (min-width: 1000px) and (max-width: 1250px) {
+    .dropdown ~ .dropdown .dropdown-content { right: 3.5rem; }
+    .dropdown-content .submenu-content { min-width: 200px; }
+    .submenu-content a { padding-left: 0.5rem; padding-right: 0.5rem; }
 }

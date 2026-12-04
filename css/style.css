@@ -1,7 +1,7 @@
 :root {
-    --primary: #4F8A8B;
-    --secondary: #E6F0FA;
-    --accent: #FBD46D;
+    --primary: #1F4E79;
+    --secondary: #F3F6FA;
+    --accent: #FFC857;
     --text: #222;
     --shadow: 0 2px 8px rgba(0,0,0,0.07);
     --radius: 12px;
@@ -38,8 +38,8 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: nowrap;
-    gap: 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
     font-weight: 600;
     white-space: nowrap;
 }
@@ -64,7 +64,7 @@ nav {
     display: none;
     position: absolute;
     left: 0;
-    top: 2.8rem;
+    top: 100%;
     background: #fff;
     min-width: 220px;
     box-shadow: var(--shadow);
@@ -347,7 +347,7 @@ footer {
   max-width: 720px;
   margin: 0 auto;
   padding: 1.5rem 2rem;
-  border: 2px solid #4F8A8B; 
+  border: 2px solid #1F4E79; 
   border-radius: 12px;
   background-color: white;   
   box-shadow: 0 4px 12px rgba(0,0,0,0.08);
@@ -374,14 +374,14 @@ footer {
 }
 
 .links-list a {
-  color: #0b5fff;
+  color: #1D5FA8;
   text-decoration: none;
   font-weight: 600;
   transition: color 0.2s;
 }
 
 .links-list a:hover {
-  color: #0047b3;
+  color: #143F70;
   text-decoration: underline;
 }
 
@@ -390,7 +390,7 @@ footer {
   font-size: 2rem;
   margin-top: 2rem;
   margin-bottom: 3rem;
-  color: #0b5fff;
+  color: #1D5FA8;
 }
 
 .contact-card {
@@ -399,7 +399,7 @@ footer {
   background-color: #fff;
   padding: 2rem;
   border-radius: 12px;
-  box-shadow: 0 6px 20px rgba(0,0,0,0.1);top: 50%;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
 
 }
 
@@ -411,7 +411,7 @@ footer {
 
 .contact-icon {
   font-size: 1.8rem;
-  color: #0b5fff;
+  color: #1D5FA8;
   margin-right: 1rem;
   width: 30px;
   text-align: center;
@@ -472,4 +472,132 @@ footer {
     padding: 10px; /* внутрішній відступ */
     
     background: #fff; /* щоб виглядало як рамка */
+}
+
+iframe { max-width: 100%; }
+
+@media (max-width: 500px) {
+    .photo-left { float: none; display: block; margin: 0 auto 1rem; }
+    .resource-item { flex-direction: column; align-items: flex-start; }
+}
+
+
+.dropdown ~ .dropdown .dropdown-content { left: auto; right: 0; }
+
+.contact-card { min-width: 0; }
+.contact-text { min-width: 0; overflow-wrap: anywhere; }
+
+/* Меню в один ряд на широких екранах */
+@media (min-width: 1000px) {
+    header .container { width: 96%; max-width: 1300px; }
+    .nav-list { flex-wrap: nowrap; width: 100%; justify-content: space-between; gap: 0.25rem; font-size: clamp(0.75rem, 1.15vw, 0.95rem); }
+    .nav-list > li > a { padding: 0.5rem 0.4rem; }
+}
+
+.links-wrapper a { overflow-wrap: anywhere; }
+
+/* Вкладене меню */
+.submenu { position: relative; display: flex; flex-direction: column; }
+.submenu-content {
+    display: none; flex-direction: column; position: absolute; right: 100%; top: -0.5rem;
+    background: #fff; min-width: 230px; padding: 0.5rem 0; box-shadow: var(--shadow); border-radius: var(--radius);
+}
+.submenu:hover > .submenu-content, .submenu:focus-within > .submenu-content { display: flex; }
+@media (max-width: 999px) {
+    .submenu-content { display: flex; position: static; box-shadow: none; padding: 0 0 0 1rem; min-width: 0; }
+}
+
+/* Сторінка «Інформатика у ЗП(ПТ)О» */
+.zpto { display: block; margin-top: 2rem; }
+.zpto h1 { text-align: center; margin-bottom: 1.5rem; }
+.card-grid { display: grid; align-items: start; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; width: 100%; }
+.card-grid .card { display: block; margin: 0; background: #fff; border: 2px solid var(--primary); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.5rem; overflow-wrap: break-word; }
+.card-grid .card-wide { grid-column: 1 / -1; }
+.card h2 { color: var(--primary); font-size: 1.25rem; margin-bottom: 1rem; }
+.card h3 { font-size: 1.05rem; margin: 1rem 0 0.5rem; }
+.card p { margin-bottom: 0.75rem; }
+.card ul, .card ol { padding-left: 1.25rem; }
+.card li { margin-bottom: 0.4rem; }
+.card a { color: #1D5FA8; }
+.card table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.card th, .card td { border: 1px solid #C9D6E3; padding: 0.4rem 0.5rem; text-align: left; vertical-align: top; }
+.card th { background: var(--secondary); }
+@media (max-width: 900px) { .card-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 500px) { .card-grid .card { padding: 1rem; } .card table { font-size: 0.75rem; } .card th, .card td { overflow-wrap: anywhere; } }
+
+/* Дві незалежні колонки без розривів */
+.card-col { display: flex; flex-direction: column; gap: 1.5rem; min-width: 0; }
+@media (max-width: 900px) {
+    .card-col { display: contents; }
+    .card-grid > .card-wide:first-child { order: 0; }
+    .card-grid > .card-wide:not(:first-child) { order: 7; }
+}
+
+/* Сторінка «Методична скарбничка» */
+.lesson { display: block; max-width: 900px; margin-top: 2rem; }
+.lesson > h1 { text-align: center; margin-bottom: 1.5rem; }
+.lesson-sheet { background: #fff; border: 2px solid var(--primary); border-radius: var(--radius); box-shadow: var(--shadow); padding: 2rem; overflow-wrap: break-word; }
+.lesson-sheet .kicker { color: #666; text-transform: uppercase; font-size: 0.85rem; font-weight: 600; }
+.lesson-sheet h2 { color: var(--primary); font-size: 1.25rem; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 2px solid var(--accent); }
+.lesson-sheet h2.lesson-title { font-size: 1.6rem; margin-top: 0.25rem; }
+.lesson-sheet h3 { font-size: 1.05rem; margin-bottom: 0.75rem; }
+.lesson-sheet p { margin-bottom: 0.85rem; }
+.lesson-sheet table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; font-size: 0.95rem; }
+.lesson-sheet th, .lesson-sheet td { border: 1px solid #C9D6E3; padding: 0.55rem 0.75rem; text-align: left; vertical-align: top; }
+.lesson-sheet thead th { background: var(--primary); color: #fff; }
+.lesson-sheet tbody th { background: var(--secondary); width: 35%; }
+.lesson-sheet .problem { background: #fff8e1; border-left: 5px solid var(--accent); border-radius: 8px; padding: 1rem 1.25rem; margin: 1rem 0; }
+.lesson-sheet .problem p { margin: 0.4rem 0 0; }
+.lesson-sheet .download { display: inline-block; background: var(--primary); color: #fff; padding: 0.8rem 1.25rem; border-radius: var(--radius); font-weight: 600; text-decoration: none; margin-top: 0.5rem; }
+.lesson-sheet .download:hover, .lesson-sheet .download:focus { background: var(--accent); color: var(--primary); }
+@media (max-width: 500px) { .lesson-sheet { padding: 1rem; } .lesson-sheet table { font-size: 0.8rem; } .lesson-sheet th, .lesson-sheet td { padding: 0.4rem; overflow-wrap: anywhere; } }
+
+/* Сторінка «Аналітична довідка» */
+.lesson.lesson-wide { max-width: 1100px; }
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; margin: 1rem 0; }
+.step { border: 2px solid var(--primary); border-radius: var(--radius); background: var(--secondary); padding: 0.85rem; }
+.step span { display: block; font-size: 1.4rem; font-weight: 700; color: var(--primary); }
+.lesson-sheet .step h3 { font-size: 0.95rem; line-height: 1.35; margin: 0.25rem 0 0.5rem; }
+.lesson-sheet .step p { font-size: 0.85rem; margin: 0; }
+.module { border-left: 5px solid var(--primary); padding-left: 1.25rem; margin: 1.5rem 0; }
+.lesson-sheet .module .kicker { margin-bottom: 0.25rem; }
+.lesson-sheet h4 { color: var(--primary); margin-bottom: 0.5rem; }
+.lesson-sheet ul { padding-left: 1.25rem; margin-bottom: 0.5rem; }
+.lesson-sheet li { margin-bottom: 0.5rem; }
+@media (max-width: 800px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 500px) { .steps { grid-template-columns: minmax(0, 1fr); } .module { padding-left: 0.75rem; } }
+
+/* Таблиця КТП */
+.lesson-sheet table.ktp { margin-top: 1rem; }
+.lesson-sheet .ktp th:nth-child(1) { width: 8%; }
+.lesson-sheet .ktp th:nth-child(2) { width: 10%; }
+.lesson-sheet .ktp th:nth-child(3) { width: 27%; }
+.lesson-sheet .ktp td p { margin-bottom: 0.4rem; }
+.lesson-sheet .ktp td.group { background: var(--secondary); color: var(--primary); font-weight: 700; text-align: center; }
+@media (max-width: 700px) {
+    .ktp thead { display: none; }
+    .ktp, .ktp tbody, .ktp tr, .ktp td { display: block; width: 100%; }
+    .ktp tr { margin-bottom: 0.75rem; }
+    .ktp td:nth-child(1):not(.group)::before { content: "Урок № "; font-weight: 700; }
+    .ktp td:nth-child(2)::before { content: "Дата: "; font-weight: 700; }
+}
+
+/* Таблиця методичної картки */
+.lesson-sheet ol { padding-left: 1.25rem; margin-bottom: 1rem; }
+.lesson-sheet .card-table th:first-child { width: 6%; }
+@media (max-width: 900px) {
+    .card-table thead { display: none; }
+    .card-table, .card-table tbody, .card-table tr, .card-table td { display: block; width: 100%; }
+    .card-table tr { margin-bottom: 0.75rem; }
+    .card-table td::before { content: attr(data-label) ": "; font-weight: 700; }
+}
+
+/* Вкладене меню відкривається праворуч */
+@media (min-width: 1000px) {
+    .submenu-content { left: 100%; right: auto; }
+}
+@media (min-width: 1000px) and (max-width: 1250px) {
+    .dropdown ~ .dropdown .dropdown-content { right: 3.5rem; }
+    .dropdown-content .submenu-content { min-width: 200px; }
+    .submenu-content a { padding-left: 0.5rem; padding-right: 0.5rem; }
 }
