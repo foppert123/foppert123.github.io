@@ -601,3 +601,24 @@ iframe { max-width: 100%; }
     .dropdown-content .submenu-content { min-width: 200px; }
     .submenu-content a { padding-left: 0.5rem; padding-right: 0.5rem; }
 }
+
+/* Розділ ЗФПО */
+.lesson-sheet .scroll { overflow-x: auto; margin-bottom: 1rem; }
+.lesson-sheet .scroll table { margin-bottom: 0; }
+.lesson-sheet ol { padding-left: 1.25rem; margin-bottom: 1rem; }
+.lesson-sheet .note { background: #fff8e1; border-left: 5px solid var(--accent); padding: 0.75rem 1rem; border-radius: 8px; }
+.lesson-sheet code { background: var(--secondary); padding: 0.1rem 0.35rem; border-radius: 4px; }
+.widget { border: 2px solid var(--primary); border-radius: var(--radius); padding: 1.25rem; }
+.widget label { display: block; margin-bottom: 0.75rem; }
+.widget input[type=range] { display: block; width: 100%; }
+.widget input[type=text] { padding: 0.4rem; font: inherit; max-width: 100%; }
+.widget button { background: var(--primary); color: #fff; border: 0; border-radius: 8px; padding: 0.5rem 1rem; font: 600 1rem inherit; cursor: pointer; margin: 0.25rem 0; }
+.widget fieldset { border: 0; margin-bottom: 1rem; }
+.widget legend { font-weight: 600; }
+.bar { height: 18px; background: var(--secondary); border-radius: 9px; overflow: hidden; }
+.bar span { display: block; height: 100%; background: var(--primary); }
+.ok { color: #1b6b36; font-weight: 600; } .bad { color: #a12622; font-weight: 600; }
+
+.lesson-sheet .tiles { padding-left: 0; columns: 2 300px; }
+.lesson-sheet .tile p { margin: 0.4rem 0 0; }
+.lesson .lead { margin-bottom: 1.25rem; }
