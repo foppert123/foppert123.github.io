@@ -60,3 +60,69 @@ body > footer { position: sticky; bottom: 0; z-index: 10; margin-top: auto; padd
 @media (max-width: 600px) { body > footer { font-size: 0.75rem; line-height: 1.4; padding: 0.5rem; } }
 @media (max-height: 450px) { body > footer { position: static; } }
 @media print { body > footer { position: static; } }
+
+/* Анімований фон: м'які кольорові плями, що повільно рухаються */
+body::before, body::after { content: ""; position: fixed; inset: -25vmax; z-index: -1; pointer-events: none; }
+body::before {
+    background:
+        radial-gradient(circle at 25% 30%, rgba(31, 78, 121, 0.26) 0, transparent 24%),
+        radial-gradient(circle at 75% 65%, rgba(74, 127, 176, 0.30) 0, transparent 26%);
+    animation: bg-drift 18s ease-in-out infinite alternate;
+}
+body::after {
+    background:
+        radial-gradient(circle at 72% 28%, rgba(255, 200, 87, 0.32) 0, transparent 20%),
+        radial-gradient(circle at 30% 72%, rgba(138, 175, 208, 0.36) 0, transparent 23%);
+    animation: bg-drift 24s ease-in-out infinite alternate-reverse;
+}
+@keyframes bg-drift {
+    0%   { transform: translate(-9vmax, -6vmax) scale(1); }
+    50%  { transform: translate(7vmax, 5vmax) scale(1.15); }
+    100% { transform: translate(-4vmax, 9vmax) scale(0.95); }
+}
+/* Плавна поява вмісту під час відкриття сторінки */
+body > main, body > .container { animation: page-in 0.6s ease-out backwards; }
+@keyframes page-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+    body::before, body::after, body > main, body > .container { animation: none; }
+}
+@media print { body::before, body::after { display: none; } }
+
+/* Картки та кнопки піднімаються при наведенні */
+.tile, .book-card, .card-grid .card, .resource-item, .edu-item, .contact-card, .quick a, .materials-btn, .lesson-sheet .download, .lesson-sheet .step, .two-plans section {
+    transition: translate 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+@media (hover: hover) {
+    .tile:hover, .book-card:hover, .card-grid .card:hover, .resource-item:hover, .edu-item:hover, .contact-card:hover, .quick a:hover, .materials-btn:hover, .lesson-sheet .download:hover, .lesson-sheet .step:hover, .two-plans section:hover {
+        translate: 0 -5px; box-shadow: 0 12px 26px rgba(31, 78, 121, 0.28);
+    }
+}
+
+/* Головний блок: градієнт і анімована рамка навколо фото */
+.greeting { background: linear-gradient(120deg, #fff, #dcEaf7, #fff3d6, #fff); background-size: 300% 300%; animation: hero-flow 12s ease-in-out infinite alternate; }
+@keyframes hero-flow { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
+@property --ring-angle { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.teacher-photo img {
+    border: 7px solid transparent;
+    background: conic-gradient(from var(--ring-angle), #1F4E79, #FFC857, #8AAFD0, #1F4E79) border-box;
+    box-shadow: 0 0 24px rgba(255, 200, 87, 0.55);
+    animation: ring-spin 4s linear infinite;
+}
+@keyframes ring-spin { to { --ring-angle: 360deg; } }
+
+/* Плавне випадаюче меню */
+@media (min-width: 1000px) {
+    .nav-list .dropdown-content, .nav-list .submenu-content { animation: menu-in 0.25s ease-out; }
+}
+@keyframes menu-in { from { opacity: 0; transform: translateY(-8px); } }
+
+/* Сніжинки */
+.snow { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.snow span { position: absolute; top: -2rem; color: #5B8FC2; line-height: 1; animation: snow-fall linear infinite; }
+@keyframes snow-fall { to { transform: translate(var(--drift), calc(100vh + 4rem)) rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+    .greeting, .teacher-photo img, .nav-list .dropdown-content, .nav-list .submenu-content { animation: none; }
+    .tile, .book-card, .card-grid .card, .resource-item, .edu-item, .contact-card, .quick a, .materials-btn, .lesson-sheet .download, .lesson-sheet .step, .two-plans section { transition: none; }
+}
+@media print { .snow { display: none; } }
