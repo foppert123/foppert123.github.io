@@ -49,3 +49,14 @@
     header nav .nav-list .dropdown-content a:hover { background: var(--accent); color: var(--primary); }
     header nav .arrow { display: none; }
 }
+
+/* Футер завжди внизу екрана */
+html { scroll-padding-bottom: 5rem; }
+body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
+body > * { flex-shrink: 0; width: 100%; box-sizing: border-box; }
+body > header { position: relative; z-index: 20; }
+body > main { margin-bottom: 2rem; }
+body > footer { position: sticky; bottom: 0; z-index: 10; margin-top: auto; padding: 0.7rem 1rem; }
+@media (max-width: 600px) { body > footer { font-size: 0.75rem; line-height: 1.4; padding: 0.5rem; } }
+@media (max-height: 450px) { body > footer { position: static; } }
+@media print { body > footer { position: static; } }
