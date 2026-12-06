@@ -126,3 +126,6 @@ body > main, body > .container { animation: page-in 0.6s ease-out backwards; }
     .tile, .book-card, .card-grid .card, .resource-item, .edu-item, .contact-card, .quick a, .materials-btn, .lesson-sheet .download, .lesson-sheet .step, .two-plans section { transition: none; }
 }
 @media print { .snow { display: none; } }
+
+.lesson-sheet .dl-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.lesson-sheet .dl-row .download { margin-top: 0.25rem; }
